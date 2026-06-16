@@ -1,0 +1,6 @@
+{
+  "name": "GW Hall of Monuments Calculator & Character Viewer",
+  "description": "Hall of Monuments reward calculator and character viewer for GW1 and GW2 with a dynamic step-by-step game guide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
